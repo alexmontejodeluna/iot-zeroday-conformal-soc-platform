@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iot-zeroday-conformal-soc-platform"
+version = "1.0.0"
+description = "Defensive real-data IoT SOC platform on UCI #942 RT-IoT2022 (123,117 Zeek flows, 0 synthetic): Leave-4-Zero-Days-Out, Benign PCA+Mahalanobis hybrid, Mondrian 95% conformal & Wipro_bulb onboarding."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Alejandro Montejo de Luna" }]
+dependencies = [
+  "numpy>=1.26",
+  "pydantic>=2.6",
+  "fastapi>=0.110",
+  "uvicorn>=0.27",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "httpx>=0.27"]
+
+[project.scripts]
+iot-soc-ops = "iot_soc_ai.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

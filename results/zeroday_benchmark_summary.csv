@@ -1,0 +1,7 @@
+detector,roc_auc,pr_auc,benign_fpr_pct,known_recall_pct,zeroday_recall_pct
+syn_flood_rule,0.832,0.9958,0.08,93.41,2.46
+port_leaky_gbt,0.9804,0.998,0.37,99.98,31.76
+supervised_behav_gbt,0.9807,0.998,0.37,99.98,31.72
+supervised_behav_irls,0.9116,0.9925,0.83,99.98,31.31
+benign_pca_mahal,0.9852,0.9986,5.66,99.99,81.95
+hybrid_gbt_plus_pca,0.9874,0.9989,5.66,99.99,81.95
